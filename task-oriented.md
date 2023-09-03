@@ -20,10 +20,11 @@
 |5|Subtract numbers with the "-" key. Press the "-" button between any 2 numbers to subtract the second from the first. For example, hit "7," "-," and then "5"|
 |6|Add numbers with the "+" key.Hit the "+" button between any 2 numbers to add them. For example, to add 5 to 10, press "5," "+," and then "10.|
 
-<div align=“left”>
-<a href=“https://youtu.be/z0XkRIG4Snw”>
-<img src="https://img.youtu.be/z0XkRIG4Snw/0.jpg" style="width:100%;">
-</a>
+<div align="left">
+<a href="https://www.youtube.com/watch?v=z0XkRIG4Snw"> 
+<img src="https://img.youtube.com/vi/z0XkRIG4Snw/0.jpg"
+ style="width:70%;">
+ </a>
 </div>
 
 [my email](mailto:s444005320@st.uqu.edu.sa)
